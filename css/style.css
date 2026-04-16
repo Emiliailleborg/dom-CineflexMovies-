@@ -1,0 +1,33 @@
+* {
+    padding: 20;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+#movies-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+article {
+  border: 1px solid #ccc;
+  padding: 12px;
+  border-radius: 12px;
+  width: 220px;
+  background: white;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
